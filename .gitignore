@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints / model weights
+checkpoints/
+*.pth
+
+# Dataset folder
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
